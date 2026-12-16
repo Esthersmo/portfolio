@@ -299,7 +299,7 @@ nav a[aria-current="page"]{color:var(--fg);box-shadow:0 2px 0 var(--z);padding-b
 .tools-big{gap:12px}.tools-big .tool{padding:0;border:0;background:none}.ti{width:24px!important;height:24px!important}
 @media (max-width:640px){.tools-big{gap:10px}.ti{width:22px!important;height:22px!important}}
 .app{margin:0 0 56px;padding:28px;border:1px solid var(--line);border-top:4px solid var(--acc);border-radius:14px;background:var(--surface)}
-.app-cat{--acc:#c98a52}.app-sem{--acc:#7da06b}
+.app-cat{--acc:#c98a52}.app-sem{--acc:#7da06b}.app-rit{--acc:#3f9c93}.app-ran{--acc:#8fbf45}.app-tal{--acc:#d0703f}
 .app-head{display:flex;gap:24px;justify-content:space-between;align-items:flex-start;margin-bottom:28px}
 .app-head h3{font-family:var(--font-display);font-size:clamp(28px,4vw,40px);margin:4px 0 8px;letter-spacing:-.02em}
 .app-head p{margin:0 0 12px;color:var(--muted);max-width:44em}
@@ -650,6 +650,52 @@ h1{font-family:"Fraunces",Georgia,serif;font-weight:800;font-size:clamp(56px,13v
         <div class="meta"><span>Procreate</span></div>
       </article>
     </div>
+    </article>
+
+    <article class="app app-rit" aria-labelledby="app-rit-t">
+      <header class="app-head">
+        <div><p class="kicker">App web · Accesibilidad cognitiva</p><h3 id="app-rit-t">A mi ritmo</h3>
+        <p>Prototipo con pictogramas y actividades sencillas para personas adultas con diversidad funcional intelectual o mental. Sigue las pautas de accesibilidad cognitiva y lectura fácil, lee en voz alta cada pantalla y guarda los datos solo en el propio aparato.</p>
+        <div class="meta"><span>HTML · CSS · JS</span><span>Lectura fácil</span><span>Pictogramas ARASAAC</span></div></div>
+        <a class="app-link" href="https://esthersmo.github.io/a-mi-ritmo/" target="_blank" rel="noopener">Abrir la app →</a>
+      </header>
+      <div class="shots wide"><figure class="shot"><img loading="lazy" decoding="async" src="imagenes/apps/rit-1-inicio.jpg" width="1200" height="800" alt="Inicio de A mi ritmo con el semáforo de cómo estás, la actividad de ahora y el menú"><figcaption><span class="n">1</span><b>Inicio con semáforo</b><span>Pregunta cómo estás (bien, me cuesta o necesito ayuda), enseña lo que toca ahora y abre cada sección con botones grandes.</span></figcaption></figure><figure class="shot"><img loading="lazy" decoding="async" src="imagenes/apps/rit-2-mi-dia.jpg" width="1200" height="800" alt="Pantalla Mi día con la actividad Descansar y la siguiente, Pasear"><figcaption><span class="n">2</span><b>Mi día</b><span>Lo que toca ahora y lo que viene después, con su pictograma, un botón de hecho y otro para escucharlo.</span></figcaption></figure><figure class="shot"><img loading="lazy" decoding="async" src="imagenes/apps/rit-3-comunicar.jpg" width="1200" height="800" alt="Pantalla Comunicar con la frase quiero beber agua hecha con pictogramas"><figcaption><span class="n">3</span><b>Comunicar</b><span>Se hacen frases tocando pictogramas, y la app las dice en voz alta.</span></figcaption></figure><figure class="shot"><img loading="lazy" decoding="async" src="imagenes/apps/rit-4-antes-de-ir.jpg" width="1200" height="800" alt="Pantalla Ir al médico con cómo es, qué llevar, los pasos y qué hacer si algo sale mal"><figcaption><span class="n">4</span><b>Antes de ir</b><span>Prepara una salida a un sitio nuevo: cómo es, qué llevar, los pasos uno a uno y qué hacer si algo sale mal.</span></figcaption></figure><figure class="shot"><img loading="lazy" decoding="async" src="imagenes/apps/rit-5-pagar.jpg" width="1200" height="800" alt="Práctica de pagos con monedas y billetes para pagar una barra de pan"><figcaption><span class="n">5</span><b>Practicar pagos</b><span>Ejercicios para pagar con monedas y billetes, además de entrevistas de trabajo y los pasos de cada sitio.</span></figcaption></figure><figure class="shot"><img loading="lazy" decoding="async" src="imagenes/apps/rit-6-ayuda.jpg" width="1200" height="800" alt="Tarjeta de ayuda con el mensaje Necesito ayuda, por favor"><figcaption><span class="n">6</span><b>Necesito ayuda</b><span>Un botón en todas las pantallas abre una tarjeta para enseñar a otra persona, que también se puede leer en voz alta.</span></figcaption></figure></div>
+    </article>
+    <article class="app app-ran" aria-labelledby="app-ran-t">
+      <header class="app-head">
+        <div><p class="kicker"><img loading="lazy" src="imagenes/apps/ranchito-icon.png" width="20" height="20" alt="" style="vertical-align:-4px;border-radius:5px;margin-right:6px;image-rendering:pixelated">App web instalable · PWA</p><h3 id="app-ran-t">Ranchito</h3>
+        <p>Gestiona las tareas del campo: animales y su comida, siembras y cosechas, limpieza, arreglos y lo que queda en el granero. Con estética de granja en pixel art dibujada a mano y funciona sin cobertura. Los datos de las capturas son de ejemplo.</p>
+        <div class="meta"><span>JavaScript · Vite</span><span>PWA</span><span>IndexedDB</span><span>Pixel art</span></div></div>
+        <a class="app-link" href="https://esthersmo.github.io/gestor-ranchito/" target="_blank" rel="noopener">Abrir la app →</a>
+      </header>
+      <div class="shots wide"><figure class="shot"><img loading="lazy" decoding="async" src="imagenes/apps/ran-1-inicio.jpg" width="1200" height="800" alt="Inicio de Ranchito con el saludo, el día de la estación y la lista Para hoy"><figcaption><span class="n">1</span><b>Para hoy</b><span>Saluda con el día de la estación y junta en una lista las comidas, tareas, cosechas y compras que tocan hoy.</span></figcaption></figure><figure class="shot"><img loading="lazy" decoding="async" src="imagenes/apps/ran-2-recursos.jpg" width="1200" height="800" alt="Pantalla Recursos con el aviso de lo que se está acabando y el inventario del granero"><figcaption><span class="n">2</span><b>Recursos</b><span>El inventario del granero por categorías, con avisos de lo que se acaba y botones para gastar y reponer.</span></figcaption></figure><figure class="shot"><img loading="lazy" decoding="async" src="imagenes/apps/ran-3-animales.jpg" width="1200" height="800" alt="Pantalla Animales con las comidas de hoy de cabras, gallinas y la cerda Lola"><figcaption><span class="n">3</span><b>Animales</b><span>Fichas por animal o por grupo con su ración. Al marcar una comida como hecha, se descuenta sola del granero.</span></figcaption></figure><figure class="shot"><img loading="lazy" decoding="async" src="imagenes/apps/ran-4-cultivos.jpg" width="1200" height="800" alt="Pantalla Cultivos con la espinaca lista para cosechar y las siembras por parcela"><figcaption><span class="n">4</span><b>Cultivos</b><span>Las siembras de cada parcela con su crecimiento y aviso cuando están listas para cosechar.</span></figcaption></figure><figure class="shot"><img loading="lazy" decoding="async" src="imagenes/apps/ran-5-tareas.jpg" width="1200" height="800" alt="Pantalla Tareas con limpiezas y arreglos atrasados y para hoy"><figcaption><span class="n">5</span><b>Tareas</b><span>Limpiezas y arreglos que se repiten cada cierto tiempo, ordenados en atrasadas, para hoy y próximas.</span></figcaption></figure><figure class="shot"><img loading="lazy" decoding="async" src="imagenes/apps/ran-6-ajustes.jpg" width="1200" height="800" alt="Ajustes de Ranchito con el estilo de la app y el fondo del rancho"><figcaption><span class="n">6</span><b>Ajustes</b><span>Se elige entre el estilo pixel art o uno sencillo, y el paisaje de fondo, que puede cambiar con la estación.</span></figcaption></figure></div>
+      <div class="mobile-also">
+        <div class="phone-frame"><img loading="lazy" decoding="async" src="imagenes/apps/ran-movil-inicio.jpg" width="540" height="1169" alt="Ranchito en un móvil: lista Para hoy y barra de secciones abajo"></div>
+        <div class="mobile-text">
+          <p class="kicker">También disponible en móvil</p>
+          <h4>Pensada para usarla en el campo</h4>
+          <p>En el móvil las secciones pasan a una barra abajo, con botones grandes para marcar comidas y tareas con una mano. Se instala como una app y sigue funcionando aunque no haya cobertura.</p>
+          <ul><li>Funciona sin conexión</li><li>Iconos pixel art propios</li><li>Datos guardados en el dispositivo</li></ul>
+        </div>
+      </div>
+    </article>
+    <article class="app app-tal" aria-labelledby="app-tal-t">
+      <header class="app-head">
+        <div><p class="kicker"><img loading="lazy" src="imagenes/apps/taller-icon.png" width="20" height="20" alt="" style="vertical-align:-4px;border-radius:5px;margin-right:6px">App web · Gestión</p><h3 id="app-tal-t">Gestor de taller</h3>
+        <p>Para talleres artesanos de cerámica, joyería, textil, velas y jabones o madera: materiales, piezas por fases de producción con su coste y precio sugerido, ventas con el beneficio real, diario de hornadas y catálogo en PDF. Los datos de las capturas son de ejemplo.</p>
+        <div class="meta"><span>HTML · CSS · JS</span><span>localStorage</span><span>Modo oscuro</span></div></div>
+        <a class="app-link" href="https://esthersmo.github.io/gestor-taller/" target="_blank" rel="noopener">Abrir la app →</a>
+      </header>
+      <div class="shots wide"><figure class="shot"><img loading="lazy" decoding="async" src="imagenes/apps/tal-1-resumen.jpg" width="1200" height="800" alt="Resumen del taller con piezas en proceso, materiales bajo mínimo, ventas del mes y avisos"><figcaption><span class="n">1</span><b>Resumen</b><span>Piezas en proceso, materiales bajo mínimo y ventas del mes, con avisos de lo que toca ahora.</span></figcaption></figure><figure class="shot"><img loading="lazy" decoding="async" src="imagenes/apps/tal-2-materiales.jpg" width="1200" height="800" alt="Pantalla Materiales con la lista de la compra y las existencias de arcillas y esmaltes"><figcaption><span class="n">2</span><b>Materiales</b><span>Existencias con su mínimo y precio por unidad, y una lista de la compra que se hace sola.</span></figcaption></figure><figure class="shot"><img loading="lazy" decoding="async" src="imagenes/apps/tal-3-piezas.jpg" width="1200" height="800" alt="Pantalla Piezas con las piezas agrupadas por fases: modelado, secado y bizcocho"><figcaption><span class="n">3</span><b>Piezas por fases</b><span>Cada pieza avanza por las fases de su oficio, con su coste y el precio sugerido.</span></figcaption></figure><figure class="shot"><img loading="lazy" decoding="async" src="imagenes/apps/tal-4-editar-pieza.jpg" width="1200" height="800" alt="Formulario para editar una pieza con fotos, horas de trabajo y materiales usados"><figcaption><span class="n">4</span><b>Ficha de la pieza</b><span>Hasta cuatro fotos, horas de trabajo, margen y la receta de materiales para calcular el coste.</span></figcaption></figure><figure class="shot"><img loading="lazy" decoding="async" src="imagenes/apps/tal-5-ventas.jpg" width="1200" height="800" alt="Pantalla Ventas con ingresos, coste, beneficio, historial y ventas por canal"><figcaption><span class="n">5</span><b>Ventas</b><span>Ingresos, coste de lo vendido y beneficio real, con el historial y el reparto por canal de venta.</span></figcaption></figure><figure class="shot"><img loading="lazy" decoding="async" src="imagenes/apps/tal-6-oscuro.jpg" width="1200" height="800" alt="Resumen del taller en modo oscuro"><figcaption><span class="n">6</span><b>Modo oscuro</b><span>Tema claro u oscuro. Los datos se guardan en el navegador, con copia de seguridad desde Ajustes.</span></figcaption></figure></div>
+      <div class="mobile-also">
+        <div class="phone-frame"><img loading="lazy" decoding="async" src="imagenes/apps/tal-movil-piezas.jpg" width="540" height="1169" alt="Gestor de taller en un móvil: piezas por fases y barra de secciones abajo"></div>
+        <div class="mobile-text">
+          <p class="kicker">También disponible en móvil</p>
+          <h4>Pensada primero para el móvil</h4>
+          <p>En el móvil las secciones pasan a una barra abajo y las piezas se pasan de fase con un toque, para usarla en el propio taller.</p>
+          <ul><li>Catálogo en PDF con foto y precio</li><li>Diario de hornadas opcional</li><li>Copia de seguridad de los datos</li></ul>
+        </div>
+      </div>
     </article>
   </section>
 
